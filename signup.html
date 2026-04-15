@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Signup Page</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <header>
+    <img src="logo.png" alt="Youth Responders Advocacy Logo" width="95px">
+    <h1>Youth Responders Advocacy</h1>
+    </header>
+    
+    <form onsubmit="return validateForm()" class="container">
+        <h1>Join Youth Responders</h1>
+        <hr>
+
+        <div class="input-group">
+            <label>Full Name</label>
+            <input type="text" id="fullName">
+            <span id="nameError" class="error"></span>
+        </div>
+
+        <div class="input-group">
+            <label>Birthdate</label>
+            <input type="date" id="birthdate">
+            <span id="birthError" class="error"></span>
+        </div>
+
+        <div class="input-group">
+            <label>Sex</label>
+            <div class="inline-group">
+                <input type="radio" name="sex" value="male"> Male
+                <input type="radio" name="sex" value="female"> Female
+            </div>
+            <span id="sexError" class="error"></span>
+        </div>
+
+        <div class="input-group">
+            <label>Email</label>
+            <input type="text" id="email">
+            <span id="emailError" class="error"></span>
+        </div>
+
+        <hr>
+
+        <div class="input-group">
+            <label>Username</label>
+            <input type="text" id="username">
+            <span id="userError" class="error"></span>
+        </div>
+
+        <div class="input-group">
+            <label>Password</label>
+            <input type="password" id="password">
+            <span id="passError" class="error"></span>
+        </div>
+
+        <div class="input-group">
+            <label>Confirm Password</label>
+            <input type="password" id="confirm">
+            <span id="confirmError" class="error"></span>
+        </div>
+
+        <hr>
+
+        <div class="input-group">
+            <label>What emergency skill interests you?</label>
+            <select id="skill">
+                <option value="">-- choose --</option>
+                <option>First Aid</option>
+                <option>Fire Safety</option>
+                <option>Disaster Prep</option>
+            </select>
+            <span id="skillError" class="error"></span>
+        </div>
+
+        <div class="input-group">
+            <label>What areas do you want training in?</label>
+            <div class="inline-group">
+                <input type="checkbox" name="training" value="CPR"> CPR
+                <input type="checkbox" name="training" value="Rescue"> Rescue
+                <input type="checkbox" name="training" value="Evacuation"> Evacuation
+            </div>
+            <span id="trainingError" class="error"></span>
+        </div>
+
+        <div class="input-group">
+            <label>How often will you volunteer?</label>
+            <div class="inline-group">
+                <input type="radio" name="volunteer" value="weekly"> Weekly
+                <input type="radio" name="volunteer" value="monthly"> Monthly
+            </div>
+            <span id="volunteerError" class="error"></span>
+        </div>
+
+        <br>
+        <button type="submit">Join and Save Lives!</button>
+
+        <p id="successMessage" class="success"></p>
+
+        <div style="text-align: center; margin-top: 10px;">
+            <a href="index.html">Back to Homepage</a>
+        </div>
+    </form>
+
+    <script src="script.js"></script>
+</body>
+</html>
