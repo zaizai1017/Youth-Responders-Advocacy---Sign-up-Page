@@ -98,6 +98,11 @@ button:hover {
   display: block; 
   margin-top: 4px;
 }
+a {
+    color: inherit;         
+    text-decoration: none; 
+    font-family: Arial, sans-serif;
+}
 
 .success {
   color: green;
